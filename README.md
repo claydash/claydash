@@ -10,7 +10,7 @@ I build products with AI agents and write market theses. IIM Bangalore.
 <tr>
 <td width="50%" valign="top">
 <a href="https://assayams.com"><img src="assets/assay.jpg" alt="Assay website"></a>
-<p><b><a href="https://assayams.com">Assay</a></b><br>I built Assay: AI agents plus a senior SAP team running SAP support. I built the product and the site.</p>
+<p><b><a href="https://assayams.com">Assay</a></b><br>AI agents for SAP support, built to prove themselves on a company's own past tickets before it pays. I built the product and the site.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://pathdeck-lake.vercel.app"><img src="assets/pathdeck.jpg" alt="PathDeck study app"></a>
@@ -20,7 +20,7 @@ I build products with AI agents and write market theses. IIM Bangalore.
 <tr>
 <td width="50%" valign="top">
 <a href="https://rivet-eight-plum.vercel.app"><img src="assets/rivet-card.jpg" alt="Rivet app"></a>
-<p><b><a href="https://rivet-eight-plum.vercel.app">Rivet</a></b><br>A consumer app you scroll like Reels, without the brain rot. Feed, reels, stories and DMs with real accounts and realtime data. Expo and Firebase.</p>
+<p><b><a href="https://rivet-eight-plum.vercel.app">Rivet</a></b><br>A social feed of short, sourced posts you enjoy like Reels and come out of sharper. One Drop a day, made to send to a friend. Real accounts, realtime DMs. Expo and Firebase.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://frontier-arudra.vercel.app"><img src="assets/frontier.jpg" alt="Frontier publication"></a>
@@ -29,7 +29,7 @@ I build products with AI agents and write market theses. IIM Bangalore.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/claydash/hackathon-grandmaster"><img src="assets/frontier-built.jpg" alt="How I build with agents"></a>
+<a href="https://github.com/claydash/hackathon-grandmaster"><img src="assets/hackathon.jpg" alt="hackathon-grandmaster pipeline"></a>
 <p><b><a href="https://github.com/claydash/hackathon-grandmaster">hackathon-grandmaster</a></b><br>Claude Code skills that take a hackathon from the event link to a submitted demo video, with parallel build agents and two reviews. <a href="https://frontier-arudra.vercel.app/how-i-built">How I build with agents</a>.</p>
 </td>
 <td width="50%" valign="top">
